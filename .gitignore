@@ -1,0 +1,17 @@
+# Virtual environment
+my_venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Trained model
+model/
+*.pkl
+
+# Streamlit
+.streamlit/
+
+# OS files
+Thumbs.db
+.DS_Store
