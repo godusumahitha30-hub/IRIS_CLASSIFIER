@@ -1,6 +1,7 @@
 import streamlit as st
 import joblib
 import pandas as pd
+import os
 
 st.title("🌸 IRIS Classification APP")
 
@@ -10,7 +11,9 @@ st.write(
 )
 
 # Load model
-model = joblib.load('D:\IRIS_CLASSIFICATION\model\model.pkl')
+model_path = os.path.join(os.path.dirname(__file__), '..', 'model', 'model.pkl')
+model = joblib.load(model_path)
+
 
 # Sidebar inputs
 st.sidebar.header("Input Features")
